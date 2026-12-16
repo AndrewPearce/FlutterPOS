@@ -27,3 +27,10 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# IDE and Flutter generated files
+.idea/
+*.iml
+.dart_tool/
+.flutter-plugins-dependencies
+build/
